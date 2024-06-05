@@ -1,1 +1,5 @@
-IXLSDFI
+Unlock the mystery of memory and challenge your visual recognition! Welcome to this innovative memory application, which features a series of cleverly designed similar patterns aimed at exercising your memory and attention. The interface is simple and intuitive, allowing you to easily choose different difficulty levels. Each level corresponds to a different number of patterns, providing three options: 1, 2, or 3 to meet your challenge needs.
+After starting, you will see a corresponding number of patterns that are briefly displayed on the screen, and you need to quickly memorize their features within a limited time. The transparency of the pattern will gradually decrease, which will increase the difficulty of memory and test your memory and focus.
+Challenge upgrade, memory matching! When the transparency is completely reduced, the game will enter the matching stage. You need to quickly find the image that matches the prompt pattern from multiple patterns on the screen within the specified time. Every successful match will bring you a sense of achievement and allow you to continue challenging higher difficulty levels.
+
+# **Contact us:[kwvxcsfdbldjtpfjc@icloud.com](mailto:kwvxcsfdbldjtpfjc@icloud.com)**
